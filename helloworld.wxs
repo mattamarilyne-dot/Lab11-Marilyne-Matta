@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+  <Product
+    Id="98BB5A62-B214-5A4E-A39D-7A1ADA2DE531"
+    Name="Hello World - Marilyne Matta"
+    Language="1033"
+    Version="1.0.0"
+    Manufacturer="Marilyne Matta"
+    UpgradeCode="5F16EAAF-A02A-5B2C-90E7-3E57FECE0E3B">
+
+    <Package
+      InstallerVersion="200"
+      Compressed="yes"
+      InstallScope="perMachine" />
+
+    <Media Id="1" Cabinet="hello.cab" EmbedCab="yes" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLDIR" Name="HelloWorld_Marilyne_Matta">
+
+          <Component
+            Id="AppFiles"
+            Guid="A1EF6FA0-7A3A-5B04-AC00-85ABB25195F1"
+            Win64="yes">
+
+            <File
+              Id="HelloEXE"
+              Name="helloworld_Marilyne_Matta.exe"
+              Source="helloworld_Marilyne_Matta.exe"
+              DiskId="1"
+              KeyPath="yes" />
+
+            <File
+              Id="ReadmeFile"
+              Name="README.md"
+              Source="README.md"
+              DiskId="1" />
+
+            <File
+              Id="GuideFile"
+              Name="user_guide.txt"
+              Source="user_guide.txt"
+              DiskId="1" />
+
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <Feature Id="Complete" Title="Hello World" Level="1">
+      <ComponentRef Id="AppFiles" />
+    </Feature>
+
+  </Product>
+</Wix>

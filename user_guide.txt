@@ -1,0 +1,14 @@
+HELLO WORLD - USER GUIDE
+
+Author: Marilyne Matta
+Version: 1.0
+
+Description:
+This application displays a Hello World message.
+
+Usage:
+Open a terminal and run:
+helloworld
+
+Expected Output:
+Hello, World from Marilyne_Matta!

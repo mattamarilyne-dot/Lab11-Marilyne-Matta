@@ -1,0 +1,7 @@
+Package: helloworld-marilyne-matta
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Marilyne Matta
+Description: A simple Hello World application by Marilyne Matta
